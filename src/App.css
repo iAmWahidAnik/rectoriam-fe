@@ -1,0 +1,25 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap");
+@reference "tailwindcss";
+
+body {
+  font-family: "Montserrat", sans-serif;
+}
+
+ @font-face {
+      font-family: 'MyCustomFont';
+      src: url('./assets/font/Montserrat-VariableFont_wght.ttf') format('ttf');
+      font-weight: normal;
+      font-style: normal;
+    }
+
+.custom-font {
+    font-family: 'MyCustomFont', sans-serif;
+}
+
+.PreHeading{
+    @apply uppercase text-center text-[#FA4C03]
+}
+
+.subHeading{
+    @apply text-2xl font-bold text-center
+}
