@@ -77,12 +77,25 @@ const Investment = () => {
     return (
         <div>
             <div>
-                <div>
-                    <h6>Funds</h6>
-                    <h2>Investment Opportunities That Work for You.</h2>
+                <div className='flex justify-between items-baseline-last py-12'>
+                    <div className='w-1/2'>
+                        <h6>Funds</h6>
+                        <h2 className='text-4xl text-[#01081B] font-bold'>Investment Opportunities That Work for You.</h2>
+                    </div>
+                    <div className='flex gap-3'>
+                        <button className='py-4 px-5 rounded-full border-2 border-gray-300 hover:bg-[#FA4C03] hover:border-none text-teal-500 transition-all duration-300'>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="8" height="13" viewBox="0 0 8 13" fill="none">
+                                <path d="M2.82795 6.364L7.77795 1.414L6.36395 0L-4.57764e-05 6.364L6.36395 12.728L7.77795 11.314L2.82795 6.364Z" fill="#4D525F" />
+                            </svg>
+                        </button>
+                        <button className='py-4 px-5 rounded-full border-2 border-gray-300 -scale-100 hover:bg-[#FA4C03] hover:border-none text-yellow-500 transition-all duration-300'>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="8" height="13" viewBox="0 0 8 13" fill="none">
+                                <path d="M2.82795 6.364L7.77795 1.414L6.36395 0L-4.57764e-05 6.364L6.36395 12.728L7.77795 11.314L2.82795 6.364Z" fill="#4D525F" />
+                            </svg>
+                        </button>
+                    </div>
                 </div>
                 <div>
-                    <h1>Button</h1>
                     <div>
                         <Swiper
                             slidesPerView={3}
@@ -96,7 +109,6 @@ const Investment = () => {
                             {
                                 data && data.map((item, index) =>
                                     <SwiperSlide key={index}>
-                                        {console.log(item.img)}
                                         <img src={item.img} alt="" />
                                     </SwiperSlide>
                                 )
